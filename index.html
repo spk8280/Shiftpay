@@ -373,7 +373,7 @@ const L = {
     original:s=>`Scheduled: ${s}`, changed:"Edited", hoursLbl:"Paid hours this day", otHoursLbl:"OT hours this day", hoursHintW:h=>`Scheduled ${h}h. Hours above that count toward OT under your rules.`, hoursHintOT:"Type any number, or tap a preset. Changes only this day.", reset:"Reset day", done:"Done",
     back:"Back", next:"Next", skip:"Skip", start:"Start using ShiftPay", save:"Save", cancel:"Cancel",
     welcomeBig:"Know your paycheck before payday.", welcomeLead:"Answer a few quick questions. ShiftPay builds your shift calendar, estimates every paycheck and tracks your No Tax on Overtime deduction.",
-    feat1:"Your rotation, filled in automatically", feat2:"Overtime, double time and holidays counted", feat3:"Take-home pay for this period, always up to date", trustLine:"Free · No sign-up · Saved only on your phone", demoBtn:"Preview", demoBar:"This is a preview.", demoStart:"Set up mine", nt_tag:"NEW TAX BREAK · 2025–2028", nt_title:"No Tax on Overtime", nt_so:y=>`Qualified OT premium in ${y} so far`, nt_track:(v)=>`On pace for ${v} by Dec 31`, nt_save:(v)=>`Could cut your federal tax by about ${v}`, nt_none:"No qualifying overtime yet this year. Hours over 40 in a workweek count.", nt_more:"How it works",
+    feat1:"Your rotation, filled in automatically", feat2:"Overtime, double time and holidays counted", feat3:"Take-home pay for this period, always up to date", trustLine:"Free · No sign-up · Saved only on your phone", demoBtn:"Preview", demoBar:"This is a preview.", demoStart:"Set up mine", lagLbl:"When is overtime paid?", lagSame:"Same paycheck", lagNextOpt:"Next paycheck", lagHint:"Many employers pay overtime one check late: OT you work this pay period shows up on the next paycheck.", lagFrom:(a,b)=>`worked ${a} – ${b}`, lagNext:h=>`${h} of OT this period → paid next check`, nt_tag:"NEW TAX BREAK · 2025–2028", nt_title:"No Tax on Overtime", nt_so:y=>`Qualified OT premium in ${y} so far`, nt_track:(v)=>`On pace for ${v} by Dec 31`, nt_save:(v)=>`Could cut your federal tax by about ${v}`, nt_none:"No qualifying overtime yet this year. Hours over 40 in a workweek count.", nt_more:"How it works",
   nt_salary:"Most salaried (exempt) employees don't get qualifying overtime. If you're salaried but paid time-and-a-half over 40 hours, it can count.",
   nt_lead:"Starting with 2025 returns, you can deduct the extra half of your time-and-a-half pay. Your employer still withholds tax as usual. You get it back when you file.",
   nt_rows:["Overtime hours over 40/week","Qualified OT premium (the extra ½)","Deduction cap","Estimated federal tax saved"], nt_soFar:"So far", nt_year:"Full year (est.)",
@@ -451,7 +451,7 @@ const L = {
     original:s=>`원래 일정: ${s}`, changed:"바꾼 날", hoursLbl:"이날 유급 시간", otHoursLbl:"이날 OT 시간", hoursHintW:h=>`기본 ${h}시간이에요. 더 늘리면 설정한 규칙대로 OT로 계산돼요.`, hoursHintOT:"숫자를 직접 입력하거나 버튼을 누르세요. 이날만 바뀌어요.", reset:"원래대로", done:"완료",
     back:"이전", next:"다음", skip:"건너뛰기", start:"ShiftPay 시작하기", save:"저장", cancel:"취소",
     welcomeBig:"급여일 전에 내 급여를 미리 알아요.", welcomeLead:"몇 가지만 답하면 근무 달력을 만들고, OT까지 포함해서 매번 급여를 계산해 드려요.",
-    feat1:"교대 패턴대로 달력 자동 완성", feat2:"OT·2배·공휴일 수당 자동 계산", feat3:"이번 급여 기간 실수령 예상, 늘 최신으로", trustLine:"무료 · 가입 없음 · 내 폰에만 저장", demoBtn:"미리 보기", demoBar:"미리 보기 화면이에요.", demoStart:"내 걸로 시작하기", nt_tag:"새 세금 혜택 · 2025–2028", nt_title:"OT 세금 공제 (No Tax on Overtime)", nt_so:y=>`${y}년 공제 대상 OT 가산분 (지금까지)`, nt_track:(v)=>`연말까지 예상 ${v}`, nt_save:(v)=>`연방세 약 ${v} 절약 예상`, nt_none:"올해 아직 공제 대상 OT가 없어요. 한 주 40시간을 넘긴 시간이 대상이에요.", nt_more:"자세히 보기",
+    feat1:"교대 패턴대로 달력 자동 완성", feat2:"OT·2배·공휴일 수당 자동 계산", feat3:"이번 급여 기간 실수령 예상, 늘 최신으로", trustLine:"무료 · 가입 없음 · 내 폰에만 저장", demoBtn:"미리 보기", demoBar:"미리 보기 화면이에요.", demoStart:"내 걸로 시작하기", lagLbl:"OT는 언제 지급되나요?", lagSame:"같은 급여에", lagNextOpt:"다음 급여에", lagHint:"많은 회사가 OT를 한 번 늦게 줘요. 이번 급여 기간에 한 OT가 다음 급여에 들어와요.", lagFrom:(a,b)=>`${a} – ${b} 근무분`, lagNext:h=>`이번 기간 OT ${h} → 다음 급여에 지급`, nt_tag:"새 세금 혜택 · 2025–2028", nt_title:"OT 세금 공제 (No Tax on Overtime)", nt_so:y=>`${y}년 공제 대상 OT 가산분 (지금까지)`, nt_track:(v)=>`연말까지 예상 ${v}`, nt_save:(v)=>`연방세 약 ${v} 절약 예상`, nt_none:"올해 아직 공제 대상 OT가 없어요. 한 주 40시간을 넘긴 시간이 대상이에요.", nt_more:"자세히 보기",
   nt_salary:"연봉제(Exempt) 직원은 보통 공제 대상 OT가 없어요. 연봉제라도 40시간 넘은 시간에 1.5배를 받는다면 대상이 될 수 있어요.",
   nt_lead:"2025년 세금 신고부터 1.5배 OT 중 '추가 0.5배' 부분을 소득에서 공제받을 수 있어요. 회사는 평소처럼 세금을 떼고, 세금 신고할 때 돌려받아요.",
   nt_rows:["주 40시간 넘은 OT 시간","공제 대상 OT 가산분 (추가 ½)","공제 한도","예상 연방세 절약액"], nt_soFar:"지금까지", nt_year:"올해 전체 (예상)",
@@ -660,7 +660,7 @@ L.es = {
   original:s=>`Programado: ${s}`, changed:"Editado", hoursLbl:"Horas pagadas este día", otHoursLbl:"Horas extra este día", hoursHintW:h=>`Programado ${h}h. Las horas de más cuentan como extra según tus reglas.`, hoursHintOT:"Escribe cualquier número o toca un botón. Solo cambia este día.", reset:"Restablecer día", done:"Listo",
   back:"Atrás", next:"Siguiente", skip:"Omitir", start:"Empezar a usar ShiftPay", save:"Guardar", cancel:"Cancelar",
   welcomeBig:"Conoce tu cheque antes del día de pago.", welcomeLead:"Responde unas preguntas rápidas. ShiftPay arma tu calendario de turnos y calcula cada cheque, con horas extra incluidas.",
-  feat1:"Tu rotación, llenada automáticamente", feat2:"Horas extra, tiempo doble y festivos incluidos", feat3:"El estimado de este periodo, siempre al día", trustLine:"Gratis · Sin registro · Se guarda solo en tu teléfono", demoBtn:"Vista previa", demoBar:"Esto es una vista previa.", demoStart:"Configurar el mío", nt_tag:"NUEVO BENEFICIO · 2025–2028", nt_title:"No Tax on Overtime", nt_so:y=>`Prima de horas extra deducible en ${y} hasta ahora`, nt_track:(v)=>`Vas para ${v} al 31 de dic.`, nt_save:(v)=>`Podrías pagar unos ${v} menos de impuesto federal`, nt_none:"Aún no tienes horas extra que califiquen este año. Cuentan las horas de más de 40 en una semana.", nt_more:"Cómo funciona",
+  feat1:"Tu rotación, llenada automáticamente", feat2:"Horas extra, tiempo doble y festivos incluidos", feat3:"El estimado de este periodo, siempre al día", trustLine:"Gratis · Sin registro · Se guarda solo en tu teléfono", demoBtn:"Vista previa", demoBar:"Esto es una vista previa.", demoStart:"Configurar el mío", lagLbl:"¿Cuándo pagan las horas extra?", lagSame:"En el mismo cheque", lagNextOpt:"En el siguiente cheque", lagHint:"Muchas empresas pagan las horas extra un cheque después: las de este periodo llegan en el siguiente.", lagFrom:(a,b)=>`trabajadas ${a} – ${b}`, lagNext:h=>`${h} extra de este periodo → en el siguiente cheque`, nt_tag:"NUEVO BENEFICIO · 2025–2028", nt_title:"No Tax on Overtime", nt_so:y=>`Prima de horas extra deducible en ${y} hasta ahora`, nt_track:(v)=>`Vas para ${v} al 31 de dic.`, nt_save:(v)=>`Podrías pagar unos ${v} menos de impuesto federal`, nt_none:"Aún no tienes horas extra que califiquen este año. Cuentan las horas de más de 40 en una semana.", nt_more:"Cómo funciona",
   nt_salary:"La mayoría de los asalariados (exentos) no tienen horas extra que califiquen. Si eres asalariado pero te pagan 1.5× después de 40 horas, sí pueden contar.",
   nt_lead:"Desde la declaración de 2025 puedes deducir la mitad extra de tu pago de tiempo y medio. Tu empleador retiene impuestos como siempre; lo recuperas al declarar.",
   nt_rows:["Horas extra de más de 40/semana","Prima deducible (la ½ extra)","Límite de la deducción","Ahorro estimado de impuesto federal"], nt_soFar:"Hasta ahora", nt_year:"Año completo (est.)",
@@ -1348,6 +1348,13 @@ function paycheck(p, fromN){
   const from = fromN != null ? Math.max(p.s, fromN) : p.s, frac = (p.e - from + 1) / (p.e - p.s + 1);
   const x = sumDays(from, p.e), lines = [];
   let gross = 0;
+  // OT paid one paycheck later: overtime-type hours come from the previous pay period
+  if(S.otLag === "next" && !KR()){
+    const pp = periodFor(p.s - 1), pFrom = fromN != null ? Math.max(pp.s, fromN) : pp.s;
+    const px = pp.e >= pFrom ? sumDays(pFrom, pp.e) : { ot:0, dbl:0, hol:0, extra:0, holx:0 };
+    ["ot","dbl","hol","extra","holx"].forEach(k => { x[k + "Now"] = x[k]; x[k] = px[k] || 0; });
+    x.otFrom = pp;
+  }
   const cap = +S.otCap || 0;
   if(cap > 0){
     if(S.payType==="salary"){ x.capped = Math.max(0, x.extra - cap); x.extra = Math.min(x.extra, cap); }
@@ -1398,7 +1405,9 @@ function calibF(){
 
 /* ================= extras ================= */
 function withOverride(k, st, fn){ const had = S.overrides[k]; S.overrides[k] = st; wkCache.clear(); try{ return fn(); } finally { if(had===undefined) delete S.overrides[k]; else S.overrides[k] = had; wkCache.clear(); } }
-function shiftValue(n, st){ const k = fromNum(n), p = periodFor(n); wkCache.clear(); const a = paycheck(p); const b = withOverride(k, st, () => paycheck(p)); return { gross: b.gross - a.gross, net: b.net - a.net }; }
+function shiftValue(n, st){ const k = fromNum(n), p = periodFor(n), q = periodFor(p.e+1), lag = S.otLag==="next" && !KR(); wkCache.clear();
+  const both = () => { const x = paycheck(p), y = lag ? paycheck(q) : null; return { gross: x.gross + (y ? y.gross : 0), net: x.net + (y ? y.net : 0) }; };
+  const a = both(), b = withOverride(k, st, both); return { gross: b.gross - a.gross, net: b.net - a.net }; }
 function ptoBalance(){
   if(!S.pto || S.pto.balance === "" || S.pto.balance == null) return null;
   const as = dayNum(S.pto.asOf || fromNum(TODAY)); let bal = +S.pto.balance || 0, p = periodFor(as), g = 0;
@@ -1576,8 +1585,10 @@ function renderStub(){
   const p = selPeriod(), pc = paycheck(p);
   const ln = (cls, l, d, v, color) => `<div class="ln ${cls}"><span class="l">${color?`<i class="sw" style="background:${color}"></i>`:""}${l}</span>${d?`<span class="d">${d}</span>`:""}<span class="v">${v}</span></div>`;
   const sec = l => `<div class="ln sec"><span class="l">${l}</span></div>`, tc = pc.tc;
-  let rows = sec(t("secEarn")) + (pc.lines.length ? pc.lines.map(x => { const od = /^(overtime|extraOT|double|holiday)$/.test(x.key) ? otDaysIn(p).map(n => fDate(n)).join(", ") : "";
+  const lagNow = pc.x.otFrom ? ((pc.x.otNow||0)+(pc.x.dblNow||0)+(pc.x.extraNow||0)+(pc.x.holxNow||0)) : 0;
+  let rows = sec(t("secEarn")) + (pc.lines.length ? pc.lines.map(x => { const od = /^(overtime|extraOT|double|holiday)$/.test(x.key) ? (pc.x.otFrom ? t("lagFrom", fDate(pc.x.otFrom.s), fDate(pc.x.otFrom.e)) + " · " : "") + otDaysIn(pc.x.otFrom || p).map(n => fDate(n)).join(", ") : "";
       return ln("", x.label || t(x.key), x.h!=null ? `${hrs(x.h)} × ${money(x.rate)}${od ? " · " + od : ""}` : "", money(x.v), x.color); }).join("") : ln("", t("regular"), "", money(0), "var(--work)"));
+  if(lagNow > 0) rows += ln("", t("lagNext", hrs(lagNow)), "", "→", "var(--muted)");
   rows += ln("gross", t("gross"), "", money(pc.gross));
   if(tc.pre.length) rows += sec(t("secPre")) + tc.pre.map(r => ln("sub", r.name, r.d, "−" + money(r.v))).join("");
   if(tc.taxes.length) rows += sec(t("secTax")) + tc.taxes.map(r => ln("sub", r.name, r.d||"", "−" + money(r.v))).join("");
@@ -2195,6 +2206,7 @@ function renderWiz(){
     } else {
       body = `<h2>${t("q2_more")}</h2><p class="lead">${t("q2_moreLead")}</p>
         ${hourly ? togH("w7", W.seventhDouble, t("seventh")) : ""}
+        <div class="field"><span class="lbl">${t("lagLbl")}</span><div class="quick">${quickH("lag", W.otLag==="next" ? "next" : "same", [["same", t("lagSame")],["next", t("lagNextOpt")]])}</div><span class="hint">${t("lagHint")}</span></div>
         <div class="field"><label for="wOw2">${t("otWarnLbl")}</label><input id="wOw2" type="number" min="0" step="1" value="${+W.otWarn||""}" placeholder="${t("noLimit")}"><span class="hint">${t("otWarnHint")}</span></div>
         <div class="field"><label for="wCap">${t("otCapLbl")}</label><input id="wCap" type="number" min="0" step="1" value="${+W.otCap||""}" placeholder="${t("noLimit")}"><span class="hint">${t("otCapHint")}</span></div>`;
       nextL = W._chain ? nextL : t("next");
@@ -2203,6 +2215,7 @@ function renderWiz(){
     const hourly = W.payType==="hourly";
     body = `<h2>${t("q_easy")}</h2><p class="lead">${t("q_easyLead")}</p>
       <div class="result"><b>${t("easyRules")}</b><ul class="easy-ul">${(hourly ? t("easyHourly") : t("easySalary")).map(x => `<li>${x}</li>`).join("")}</ul></div>
+      <div class="field"><span class="lbl">${t("lagLbl")}</span><div class="quick">${quickH("lag", W.otLag==="next" ? "next" : "same", [["same", t("lagSame")],["next", t("lagNextOpt")]])}</div><span class="hint">${t("lagHint")}</span></div>
       <div class="picks">${pickH("ez", W._easy === false ? 0 : 1, [[1, t("easyYes")[0], t("easyYes")[1]],[0, t("easyNo")[0], t("easyNo")[1]]])}</div>`;
   } else if(step==="since"){
     const hist = S.schedHist || [];
@@ -2309,7 +2322,7 @@ function wireWiz(){
   el.querySelectorAll("[data-sm2]").forEach(b => b.onclick = () => { W._since.mode = b.dataset.sm2; renderWiz(); });
   const wsn = $("#wSince"); if(wsn) wsn.onchange = () => { if(/^\d{4}-\d{2}-\d{2}$/.test(wsn.value)) W._since.date = wsn.value; };
   el.querySelectorAll("[data-ez]").forEach(b => b.onclick = () => { W._easy = b.dataset.ez==="1"; renderWiz(); });
-  setv("sm","semiMode"); setv("mm","monthlyMode"); setv("tx","taxPct",true);
+  setv("lag","otLag"); setv("sm","semiMode"); setv("mm","monthlyMode"); setv("tx","taxPct",true);
   el.querySelectorAll(".strip [data-n]").forEach(b => b.onclick = () => { const n = +b.dataset.n, i = W._tapped.indexOf(n); i>=0 ? W._tapped.splice(i,1) : W._tapped.push(n); renderWiz(); });
   const payPrev = () => { const c = $("#wPayPrev"); if(!c) return; try{ const np = periodFor(TODAY, W); c.innerHTML = t("periodPreview", fDate(np.s), fDate(np.e)); }catch(e){} };
   const calc = () => { const c = $("#wCalc"); if(c) c.innerHTML = t("paidHours", paidHours(W.shiftStart, W.shiftEnd, W.breakMin)); };
